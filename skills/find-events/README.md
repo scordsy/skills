@@ -15,7 +15,7 @@ Four search lanes found 26 events. The checker confirmed 18, marked 6 as not yet
 What it found that a search would not have:
 
 - **The price you would actually pay.** Health & Wellbeing at Work sells standard tickets from GBP 79 + VAT, but anyone selling into HR or wellbeing must buy the GBP 600 + VAT supplier ticket.
-- **The doors that are shut.** Engage Employee Summit is free for practitioners and GBP 1,495 for suppliers, and its one-to-one meetings are closed to suppliers. Three senior HR rooms in the window only let a supplier in as a sponsor or with a paid supplier package, and an HR conference for schools only as an exhibitor.
+- **The doors that are shut.** Engage Employee Summit is free for practitioners and GBP 1,495 for suppliers, and its pre-arranged one-to-one meetings are partner entitlements, not part of the supplier ticket. Three senior HR rooms in the window only let a supplier in as a sponsor or with a paid supplier package, and an HR conference for schools only as an exhibitor.
 - **A dead event still on listing sites.** The last edition of The Watercooler Event that could be found was May 2025. A 2026 edition was announced, nothing shows it ran, and its domain now shows unrelated content.
 - **A trip.** HR Minds Summit and Health & Wellbeing at Work run on the same days at the same venue.
 
